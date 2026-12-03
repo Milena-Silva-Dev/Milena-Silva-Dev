@@ -29,40 +29,64 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>🧩 Odoo 19 &nbsp;|&nbsp; Comissões de Vendas</h4>
-      <a href="https://github.com/Milena-Silva-Dev/sales_commission">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Milena-Silva-Dev&repo=sales_commission&theme=transparent&title_color=8B5CF6&text_color=9CA3AF&icon_color=EC4899&border_color=8B5CF6&hide_border=false" alt="sales_commission" />
-      </a>
-      <p align="left">
-        <sub>
-          Módulo completo de gestão, aprovação executiva e fechamento financeiro de comissões, com suporte multi-empresa, metas progressivas, trava comercial de desconto e integração com o Contas a Pagar na localização brasileira.
-        </sub>
-      </p>
+    <td align="left" valign="top">
+      <br />
+      <h3 align="center">🧩 Gestão de Comissões de Vendas &nbsp;•&nbsp; Odoo 19</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Odoo_19-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo 19" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/XML-5B21B6?style=flat-square&logo=xml&logoColor=white" alt="XML" />
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Odoo_19-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo 19" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/XML-5B21B6?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
+      <p>
+        Módulo completo de <b>gestão, aprovação executiva e fechamento financeiro de comissões de vendas</b> para o Odoo 19 Community, com suporte multi-empresa e integração nativa com o <b>Contas a Pagar</b> na localização brasileira.
+      </p>
+      <ul>
+        <li>🎯 <b>Motor de cálculo:</b> planos por equipe ou vendedor, 4 gatilhos de elegibilidade, faixas progressivas de meta mensal, exceções por produto ou categoria e trava comercial de desconto</li>
+        <li>📊 <b>Painel executivo:</b> KPIs consolidados e aprovação da diretoria, em lote ou individual</li>
+        <li>💰 <b>Fechamento mensal:</b> geração automática da conta a pagar, com sincronização da baixa bancária e recibo consolidado em PDF</li>
+        <li>🔒 <b>Segurança:</b> isolamento multi-empresa, bloqueio pós-aprovação e trava de estorno</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/Milena-Silva-Dev/sales_commission">
+          <img src="https://img.shields.io/badge/Ver_reposit%C3%B3rio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório sales_commission" />
+        </a>
       </p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h4>☕ Java &nbsp;|&nbsp; Mime Papelaria</h4>
-      <a href="https://github.com/Milena-Silva-Dev/Projeto-Final">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Milena-Silva-Dev&repo=Projeto-Final&theme=transparent&title_color=8B5CF6&text_color=9CA3AF&icon_color=EC4899&border_color=8B5CF6&hide_border=false" alt="Projeto-Final" />
-      </a>
-      <p align="left">
-        <sub>
-          Projeto final da Academia Java, baseado na minha loja de papelaria. API REST com rotas separadas para usuários comuns e administradores, autenticação com OAuth2 e JWT, e testes de endpoints no Postman.
-        </sub>
-      </p>
+  </tr>
+</table>
+
+<br />
+
+<table align="center" width="100%">
+  <tr>
+    <td align="left" valign="top">
+      <br />
+      <h3 align="center">☕ Mime Papelaria &nbsp;•&nbsp; Java</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+      </p>
+      <p>
+        Projeto final da <b>Academia Java</b>, unindo tudo o que aprendi em 3 meses. Ele é baseado na minha loja de papelaria, idealizada há muitos anos e que recentemente começou a se tornar realidade.
+      </p>
+      <ul>
+        <li>🔐 <b>Segurança:</b> OAuth2, JWT Token (Bearer) e senhas criptografadas</li>
+        <li>🛣️ <b>API:</b> rotas separadas para usuários comuns e administradores</li>
+        <li>🧪 <b>Testes no Postman:</b> autenticação, CRUD, validação de tokens JWT e tratamento de erros</li>
+        <li>🖥️ <b>Frontend:</b> arquitetura MVC com Thymeleaf, HTML, CSS e Bootstrap</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/Milena-Silva-Dev/Projeto-Final">
+          <img src="https://img.shields.io/badge/Ver_reposit%C3%B3rio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Projeto-Final" />
+        </a>
+        <a href="https://drive.google.com/file/d/1MVEluYuQdzQYJZenx2EGZPARNXOhDTAL/view?usp=drive_link">
+          <img src="https://img.shields.io/badge/Documenta%C3%A7%C3%A3o_da_API-EC4899?style=for-the-badge&logo=postman&logoColor=white" alt="Documentação da API" />
+        </a>
       </p>
     </td>
   </tr>
@@ -132,22 +156,26 @@
 
 <br />
 
-<!-- ===================== ESTATÍSTICAS ===================== -->
-<h2 align="center">📊 Estatísticas do GitHub</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Milena-Silva-Dev&show_icons=true&theme=transparent&title_color=8B5CF6&text_color=9CA3AF&icon_color=EC4899&ring_color=8B5CF6&hide_border=true" alt="Stats" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milena-Silva-Dev&layout=compact&theme=transparent&title_color=8B5CF6&text_color=9CA3AF&hide_border=true" alt="Top Langs" />
-    </td>
-  </tr>
-</table>
+<!-- ===================== GITHUB ===================== -->
+<h2 align="center">📊 Meu GitHub</h2>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Milena-Silva-Dev&theme=transparent&ring=8B5CF6&fire=EC4899&currStreakLabel=8B5CF6&sideLabels=9CA3AF&currStreakNum=9CA3AF&sideNums=9CA3AF&dates=9CA3AF&hide_border=true" alt="Streak" />
+  <a href="https://github.com/Milena-Silva-Dev">
+    <img src="https://img.shields.io/github/followers/Milena-Silva-Dev?label=Seguidores&style=for-the-badge&logo=github&color=8B5CF6&labelColor=5B21B6" alt="Seguidores" />
+  </a>
+  <a href="https://github.com/Milena-Silva-Dev?tab=repositories">
+    <img src="https://img.shields.io/badge/Reposit%C3%B3rios-ver_todos-EC4899?style=for-the-badge&logo=github&labelColor=5B21B6" alt="Repositórios" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/languages/top/Milena-Silva-Dev/sales_commission?label=sales_commission&style=for-the-badge&color=8B5CF6&labelColor=5B21B6" alt="Linguagem principal do sales_commission" />
+  <img src="https://img.shields.io/github/last-commit/Milena-Silva-Dev/sales_commission?label=%C3%9Altimo%20commit&style=for-the-badge&color=EC4899&labelColor=5B21B6" alt="Último commit do sales_commission" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/languages/top/Milena-Silva-Dev/Projeto-Final?label=Projeto-Final&style=for-the-badge&color=8B5CF6&labelColor=5B21B6" alt="Linguagem principal do Projeto-Final" />
+  <img src="https://img.shields.io/github/last-commit/Milena-Silva-Dev/Projeto-Final?label=%C3%9Altimo%20commit&style=for-the-badge&color=EC4899&labelColor=5B21B6" alt="Último commit do Projeto-Final" />
 </p>
 
 <br />
